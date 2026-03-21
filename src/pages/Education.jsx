@@ -1,9 +1,8 @@
 import MyComponent from "../components/MyComponent"
 import SampleBlock from "../components/SampleBlock"
-import ProductList from "../components/ProductList"
 import ComponentUseState from "../components/ComponentUseState"
 import SampleBlockUsestate from "../components/SampleBlock"
-import Counter from "../components/Counter"
+import Counter from "../components/ui/Counter"
 import MyList from "../components/MyList"
 
 export default function Education(){

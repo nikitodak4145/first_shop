@@ -1,6 +1,6 @@
 import { useState } from "react"
-import CounterView from "./CounterView"
-import CounterButton from "./CounterButton"
+import CounterView from "../CounterView"
+import CounterButton from "../CounterButton"
 
 export default function Counter(){
 const [count, setCount] = useState(0)

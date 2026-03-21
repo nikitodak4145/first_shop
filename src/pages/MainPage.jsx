@@ -1,4 +1,4 @@
-import ProductList from '../components/ProductList'
+import ProductList from '../components/blocks/ProductList'
 import Header from '../Header'
 import ComponentUseState from '../components/ComponentUseState'
 import SampleBlockUsestate from '../components/SampleBlockUseState'

@@ -1,12 +1,11 @@
 import { useState } from "react";
 import ProductCard from "./ProductCard";
-
 export default function ProductList() {
   const [items, setItems] = useState([
     { id: "1", image: "https://picsum.photos/300/200", title: "Клубничка", description: "очень вкусно", price: "100", discount: 50 },
-    { id: "2", image: "https://picsum.photos/300/190", title: "Джостик", description: "очень вкусно", price: "120", discount: 30 },
-    { id: "3", image: "https://picsum.photos/300/199", title: "Мяч", description: "очень вкусно", price: "130", discount: 40 },
-    { id: "4", image: "https://picsum.photos/300/195", title: "Вишенка", description: "очень вкусно", price: "90", discount: 20 },
+    { id: "2", image: "https://picsum.photos/300/190", title: "Джостик", description: "очень красиво", price: "120", discount: 30 },
+    { id: "3", image: "https://picsum.photos/300/199", title: "Мяч", description: "очень сочно", price: "130", discount: 40 },
+    { id: "4", image: "https://picsum.photos/300/195", title: "Вишенка", description: "очень ярко", price: "90", discount: 20 },
     { id: "5", image: "https://picsum.photos/300/197", title: "Яблочко", description: "очень вкусно", price: "122", discount: 25 },
   ]);
 

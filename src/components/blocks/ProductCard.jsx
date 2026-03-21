@@ -1,5 +1,5 @@
 import { useState } from "react";
-import AddCount from "./AddCount";
+import AddCount from "../ui/AddCount";
 
 export default function ProductCard({ 
   image, 
