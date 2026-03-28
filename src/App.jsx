@@ -16,8 +16,10 @@ function App() {
 
 
   return (
+    <div>
     <MainPage />
-
+    <Education />
+    </div>
 
   )
 }

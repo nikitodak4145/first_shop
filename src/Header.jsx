@@ -1,6 +1,16 @@
+import { useState } from "react"
+
 function Header(){
+const {isAuth, setIsAuth} = useState(false)
+
     return(
-      <h1>Мой магазин</h1>
+      <header>
+        Мой магазин
+        {isAuth 
+        ? <button onClick={()=> setIsAuth(true)}>Выйти</button>
+        : <button  onClick={()=> setIsAuth(false)}>Войти</button>
+        }
+      </header>
     )
   }
   

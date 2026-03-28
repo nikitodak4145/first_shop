@@ -4,6 +4,7 @@ import ComponentUseState from "../components/ComponentUseState"
 import SampleBlockUsestate from "../components/SampleBlock"
 import Counter from "../components/ui/Counter"
 import MyList from "../components/MyList"
+import FirstCond from "../components/FirstCond"
 
 export default function Education(){
     return(
@@ -19,6 +20,7 @@ export default function Education(){
             <SampleBlockUsestate />
             <Counter />
             <MyList />
+            <FirstCond />
             
             
 
