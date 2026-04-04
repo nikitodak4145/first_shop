@@ -5,8 +5,15 @@ import SampleBlockUsestate from "../components/SampleBlock"
 import Counter from "../components/ui/Counter"
 import MyList from "../components/MyList"
 import FirstCond from "../components/FirstCond"
+import OnChangeComp from "../components/OnChangeComp"
+import { useEffect } from "react"
+    
+
 
 export default function Education(){
+    useEffect(()=> {
+        console.log('Страница Education загрузилась');
+    }, [])
     return(
         <div className="flex flex-col gap-10">
             <h1>Обучающая страница</h1>
@@ -21,6 +28,7 @@ export default function Education(){
             <Counter />
             <MyList />
             <FirstCond />
+            <OnChangeComp />
             
             
 
