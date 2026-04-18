@@ -2,12 +2,16 @@ import { useState } from "react";
 import ProductCard from "./ProductCard";
 export default function ProductList() {
   const [items, setItems] = useState([
-    { id: "1", image: "https://picsum.photos/300/200", title: "Клубничка", description: "очень вкусно", price: "100", discount: 50 },
-    { id: "2", image: "https://picsum.photos/300/190", title: "Джостик", description: "очень красиво", price: "120", discount: 30 },
-    { id: "3", image: "https://picsum.photos/300/199", title: "Мяч", description: "очень сочно", price: "130", discount: 40 },
-    { id: "4", image: "https://picsum.photos/300/195", title: "Вишенка", description: "очень ярко", price: "90", discount: 20 },
-    { id: "5", image: "https://picsum.photos/300/197", title: "Яблочко", description: "очень вкусно", price: "122", discount: 25 },
+    { id: 1, name: "Клубничка", price: 100, image: "https://picsum.photos/300/200" },
+    { id: 2, name: "Джостик", price: 120, image: "https://picsum.photos/300/190" },
+    { id: 3, name: "Мяч", price: 130, image: "https://picsum.photos/300/199" },
+    { id: 4, name: "Вишенка", price: 90, image: "https://picsum.photos/300/195" },
+    { id: 5, name: "Яблочко", price: 80, image: "https://picsum.photos/300/197" },
+    { id: 6, name: "Арбуз", price: 150, image: "https://picsum.photos/300/198" },
+    { id: 7, name: "Банан", price: 60, image: "https://picsum.photos/300/196" },
+    { id: 8, name: "Апельсин", price: 110, image: "https://picsum.photos/300/194" },
   ]);
+
 
   function removeItem(id) {
     const updateList = items.filter((item) => item.id !== id);
