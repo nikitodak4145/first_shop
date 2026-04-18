@@ -26,7 +26,7 @@ export default function Education(){
             <ComponentUseState />
             <SampleBlockUsestate />
             <Counter />
-            <MyList />
+            
             <FirstCond />
             <OnChangeComp />
             

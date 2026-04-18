@@ -6,12 +6,13 @@ export default function ProductCard({
   title, 
   description, 
   price,
+  oldPrice,
   discount
 }) {
   const [count, setCount] = useState(0);
   const [isVisible, setIsVisible] = useState(false);
 
-  // Расчет цены со скидкой прямо здесь!
+  // Расчет цены со скидкой
   const discountedPrice = discount 
     ? (parseFloat(price) * (1 - discount / 100)).toFixed(2) 
     : price;
@@ -35,7 +36,7 @@ export default function ProductCard({
         <span className="absolute top-3 left-3 bg-gradient-to-r from-pink-500 to-red-500 text-white text-xs px-3 py-1 rounded-full">
           New
         </span>
-        {discount && (
+        {discount > 0 && (
           <span className="absolute top-3 right-3 bg-red-500 text-white text-sm font-bold px-3 py-1 rounded-full">
             -{discount}%
           </span>
@@ -44,14 +45,19 @@ export default function ProductCard({
 
       <div className="p-6">
         <h3 className="text-xl font-semibold text-gray-900 mb-2">{title}</h3>
-        <p className="text-gray-500 text-sm mb-4">{description}</p>
+        <p className="text-gray-600 text-sm mb-4">{description}</p>
 
         <div className="flex items-center justify-between mb-5">
-          <div className="flex items-baseline gap-2">
+          <div className="flex items-baseline gap-2 flex-wrap">
             <span className="text-2xl font-bold text-gray-900">
               {discountedPrice} BYN
             </span>
-            {discount > 0 && (
+            {oldPrice && (
+              <span className="text-sm text-gray-400 line-through">
+                {oldPrice} BYN
+              </span>
+            )}
+            {!oldPrice && discount > 0 && (
               <span className="text-sm text-gray-400 line-through">
                 {price} BYN
               </span>
@@ -61,7 +67,7 @@ export default function ProductCard({
 
         {!isVisible ? (
           <button 
-            className="w-full bg-blue-600 text-black py-3 rounded-xl font-medium shadow-md hover:bg-blue-700 active:scale-95 transition-all"
+            className="w-full bg-blue-600 text-black font-semibold py-3 rounded-xl shadow-md hover:bg-blue-700 active:scale-95 transition-all"
             onClick={handleBuy}
           >
             Купить
@@ -71,7 +77,7 @@ export default function ProductCard({
             <AddCount count={count} setCount={setCount} setIsVisible={setIsVisible} />
             <button 
               onClick={() => console.log(`${count} товаров`, id)}
-              className="w-full mt-2 bg-green-600 text-black py-2 rounded-xl font-medium hover:bg-green-700 transition-all"
+              className="w-full mt-2 bg-green-600 text-black font-semibold py-2 rounded-xl hover:bg-green-700 transition-all"
             >
               Добавить в корзину
             </button>

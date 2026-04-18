@@ -1,17 +1,16 @@
 import { useState } from "react";
 
-export default function SearchBlock({items, setSearchFiltered}){
+export default function SearchBlock({ items, onSearch }) {
+    const [query, setQuery] = useState("")
 
-    const [query, setQuery] = useState("") // Убираем "test"
-
-    function handleChange(event){
+    function handleChange(event) {
         const value = event.target.value
-        const listFiltered = items.filter(item =>
-            item.name.toLowerCase().includes(value.toLowerCase()) // Исправлено toLocaleLowerCase на toLowerCase
-        )
-
-        setSearchFiltered(listFiltered)    
-        setQuery(value) // Теперь query обновляется при каждом вводе
+        setQuery(value)
+        
+        // Вызываем функцию из родителя
+        if (onSearch) {
+            onSearch(value)
+        }
     }
     
     return(
