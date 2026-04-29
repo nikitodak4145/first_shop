@@ -7,6 +7,7 @@ import MyList from "../components/MyList"
 import FirstCond from "../components/FirstCond"
 import OnChangeComp from "../components/OnChangeComp"
 import { useEffect } from "react"
+import Users from "../components/Users"
     
 
 
@@ -17,6 +18,7 @@ export default function Education(){
     return(
         <div className="flex flex-col gap-10">
             <h1>Обучающая страница</h1>
+            <Users/>
             <MyComponent />
             <SampleBlock
             title={'Заголовок'}
