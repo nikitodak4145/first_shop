@@ -9,6 +9,7 @@ import ProductCard from './components/blocks/ProductCard'
 import ProductList from './components/blocks/ProductList'
 import MainPage from './pages/MainPage'
 import Education from './pages/Education'
+import {Routes, Route} from 'react-router-dom'
 
 
 
@@ -16,9 +17,14 @@ function App() {
 
 
   return (
+
     <div>
-    <MainPage />
-    <Education />
+      <Routes>
+        <Route path='/' element={<Main/>}></Route>
+
+      </Routes>
+
+
     </div>
 
   )

@@ -2,7 +2,6 @@ import { useState, useRef, useMemo } from "react";
 import ProductCard from "./ProductCard";
 
 export default function ProductList() {
-<<<<<<< HEAD
   const [items] = useState([
     { id: 1, image: "https://www.bigberthaoriginal.se/cdn/shop/products/lounge-pug-saccosacksoffa-josephine-klassisk-manchestertyg-minkbrun_LPJOSOFACMI_01_V2_650x650.jpg?v=1677662802", title: "Диван 'Комфорт'", description: "Мягкий диван", price: 899, oldPrice: 1299, discount: 31 },
     { id: 2, image: "https://m.media-amazon.com/images/I/91OYjjcOq9L._AC_SY300_SX300_QL70_ML2_.jpg", title: "Кровать 'Сон'", description: "Ортопедическая", price: 699, oldPrice: 999, discount: 30 },
@@ -94,25 +93,6 @@ export default function ProductList() {
     setOpenBlock(null);
     if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
   };
-=======
-  const [items, setItems] = useState([
-    { id: 1, name: "Клубничка", price: 100, image: "https://picsum.photos/300/200" },
-    { id: 2, name: "Джостик", price: 120, image: "https://picsum.photos/300/190" },
-    { id: 3, name: "Мяч", price: 130, image: "https://picsum.photos/300/199" },
-    { id: 4, name: "Вишенка", price: 90, image: "https://picsum.photos/300/195" },
-    { id: 5, name: "Яблочко", price: 80, image: "https://picsum.photos/300/197" },
-    { id: 6, name: "Арбуз", price: 150, image: "https://picsum.photos/300/198" },
-    { id: 7, name: "Банан", price: 60, image: "https://picsum.photos/300/196" },
-    { id: 8, name: "Апельсин", price: 110, image: "https://picsum.photos/300/194" },
-  ]);
-
-
-  function removeItem(id) {
-    const updateList = items.filter((item) => item.id !== id);
-    setItems(updateList);
-    console.log("удален элемент с id:", id);
-  }
->>>>>>> 46d493bd4c51aa4f9b84f34aeb5660aedca0ecd7
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-6">
