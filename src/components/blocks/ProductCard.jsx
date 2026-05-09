@@ -1,5 +1,6 @@
 import { useState } from "react";
 import AddCount from "../ui/AddCount";
+import {Link} from 'react-router-dom'
 
 export default function ProductCard({ 
   image, 
@@ -75,12 +76,14 @@ export default function ProductCard({
         ) : (
           <div className="animate-in fade-in zoom-in duration-200">
             <AddCount count={count} setCount={setCount} setIsVisible={setIsVisible} />
+            <Link to={'/bin/' +id}>
             <button 
               onClick={() => console.log(`${count} товаров`, id)}
               className="w-full mt-2 bg-green-600 text-black font-semibold py-2 rounded-xl hover:bg-green-700 transition-all"
             >
               Добавить в корзину
             </button>
+            </Link>
           </div>
         )}
       </div>

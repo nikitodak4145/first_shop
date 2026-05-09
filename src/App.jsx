@@ -10,6 +10,8 @@ import ProductList from './components/blocks/ProductList'
 import MainPage from './pages/MainPage'
 import Education from './pages/Education'
 import {Routes, Route} from 'react-router-dom'
+import Auth from './pages/Auth'
+import ProductPage from './pages/ProductPage'
 
 
 
@@ -20,7 +22,10 @@ function App() {
 
     <div>
       <Routes>
-        <Route path='/' element={<Main/>}></Route>
+        <Route path='/' element={<MainPage/>}></Route>
+        <Route path='/edu' element={<Education/>}></Route>
+        <Route path='/login' element={<Auth/>}></Route>
+        <Route path='/bin/:id' element={<ProductPage/>}></Route>
 
       </Routes>
 
