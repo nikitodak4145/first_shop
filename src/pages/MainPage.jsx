@@ -6,11 +6,10 @@ import MyList from '../components/MyList'
 
 export default function MainPage(){
     return(
-        <div>
-        <Header/>
-        <ProductList/>
-        <ComponentUseState />
-        
+        <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
+            <Header/>
+            <ProductList/>
+            <ComponentUseState />
         </div>
     )
 }
