@@ -1,7 +1,8 @@
-import { useState, useRef, useMemo } from "react";
+import { useState, useRef, useEffect, useMemo } from "react";
 import ProductCard from "./ProductCard";
 
 export default function ProductList() {
+<<<<<<< HEAD
   const [items] = useState([
     { id: 1, image: "https://www.bigberthaoriginal.se/cdn/shop/products/lounge-pug-saccosacksoffa-josephine-klassisk-manchestertyg-minkbrun_LPJOSOFACMI_01_V2_650x650.jpg?v=1677662802", title: "Диван 'Комфорт'", description: "Мягкий диван", price: 899, oldPrice: 1299, discount: 31 },
     { id: 2, image: "https://m.media-amazon.com/images/I/91OYjjcOq9L._AC_SY300_SX300_QL70_ML2_.jpg", title: "Кровать 'Сон'", description: "Ортопедическая", price: 699, oldPrice: 999, discount: 30 },
@@ -18,7 +19,21 @@ export default function ProductList() {
     { id: 13, image: "https://m.media-amazon.com/images/I/71Hmj3fGkIL._AC_SX679_.jpg", title: "Этажерка", description: "Для ванной", price: 149, oldPrice: 229, discount: 35 },
     { id: 14, image: "https://content.cylindo.com/api/v2/4608/products/27191305/frames/1/27191305.webp?size=1024&feature=1:302_TIME_BLUSH&feature=LEGS:black_metal", title: "Кушетка", description: "Для прихожей", price: 399, oldPrice: 599, discount: 33 },
     { id: 15, image: "data:image/webp;base64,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", title: "Письменный стол", description: "С ящиками", price: 279, oldPrice: 399, discount: 30 },
+=======
+  const [items, setItems] = useState([
+   
+>>>>>>> 24866156838092a1c85010216c61c63e66a43364
   ]);
+
+  useEffect(()=> {
+    
+    fetch("https://69f2147bb15130b9735280c3.mockapi.io/products")
+    .then(res=>res.json())
+    .then(data=>{console.log(data)
+    setItems(data)
+})
+
+ }, [])
 
   const [search, setSearch] = useState("");
   const [minPrice, setMinPrice] = useState("");
